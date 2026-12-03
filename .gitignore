@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+
+# bskcrawl runtime data
+data/
+downloads/
+config.toml
+*.db
+*.db-wal
+*.db-shm
+*.lock
+logs/
+store/downloads
+store/data
+
+# sandbox-local uv caches (ignore if moved into the repo)
+.uv-cache/
+.uv-python/
