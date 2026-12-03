@@ -1,0 +1,26 @@
+# bskcrawl configuration — copy to config.toml and adjust.
+# Relative paths are resolved against this file's directory,
+# so cron jobs work from any working directory.
+
+# SQLite database that stores watched accounts and download progress.
+db_path = "store/data/bskcrawl.db"
+
+# Images are stored under <download_root>/<handle>/...
+download_root = "store/downloads"
+
+# AppView host. The public endpoint needs no login for reading feeds.
+api_host = "https://public.api.bsky.app"
+
+# HTTP behaviour.
+http_timeout = 30.0
+http_retries = 3
+
+# Pagination: items per page (max 100) and safety cap of pages per run.
+page_limit = 100
+max_pages = 10
+
+# The account's own replies still count as its posts.
+include_replies = true
+
+# Reposts show someone else's images; off by default.
+include_reposts = false
